@@ -1,0 +1,8 @@
+{
+  "name": "JDS Displays Clone",
+  "description": "A polished digital signage agency landing page with animations, a quote widget, and a chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
